@@ -1,0 +1,8 @@
+名称：hrz1
+服务器地址：mqtt://192.168.43.231
+端口：1883
+Client ID：mqttx_971bdb98
+用户名：hrz1
+密码：zdsysc0516
+订阅消息主题： test1
+发布主题：test1
